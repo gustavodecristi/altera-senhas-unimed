@@ -9,10 +9,10 @@
     grid-template-columns: 1fr 3fr;
 }
 
-#teste1{
+aside{
     background-color: aqua;
 }
 
-#teste2{
-    background-color: rgb(235, 116, 13);
+hr{
+    margin: 2rem 2rem 0;
 }
