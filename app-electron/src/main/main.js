@@ -1,12 +1,14 @@
-const { app, BrowserWindow } = require('electron/main')
+const { app, BrowserWindow, Menu } = require('electron/main')
 
 const createWindow = () => {
   const win = new BrowserWindow({
-    width: 800,
-    height: 600
+    width: 1160,
+    height: 720
   })
 
-  win.loadFile('index.html')
+  Menu.setApplicationMenu(null)
+
+  win.loadFile('./src/renderer/index.html')
 }
 
 app.whenReady().then(() => {

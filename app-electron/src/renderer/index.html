@@ -5,29 +5,76 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Trocador de Senhas</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">
+    <script src="./script.js" defer></script>
 </head>
 <body>
-    <div class="window">
-        <aside>
+    <aside>
+        <img src="./imagens/logo_unimed.png" alt="Logo da Unimed" class="logo">
 
-        </aside>
-        <div id="teste2">
-            <header>
-                <div>
-                    <img src="" alt="">
-                    <p>Alteração de senha</p>
-                </div>
-            </header>
-            <main>
-                <div>
-                    <img src="" alt="">
-                    <h1>Alterar senha do usuário</h1>
-                    <p>Preencha os dados abaixo para definir uma nova senha de acesso.</p>
-                </div>
-
-                <hr>
-            </main>
+        <div>
+            <p class="aside-titulo">Cuidar de<br>pessoas é o<br>que <span>nos move</span></p>
+            <p class="aside-subtitulo">Altere a senha de acesso<br>do cliente com segurança<br>e praticidade.</p>
         </div>
+
+        <img src="./imagens/image.png" alt="" class="image-aside">
+
+        <div class="aside-card">
+            <p>Senha segura</p>
+            <p>Para passar nas validações de segurança, é necessário que a nova senha tenha pelo menos 8 caracteres, incluindo uma letra maiúscula, uma letra minúscula, um número e um caractere especial.</p>
+        </div>
+    </aside>
+    <div id="content">
+        <header>
+            <div>
+                <img src="./imagens/cadeado.svg" alt="Ícone Cadeado" class="icone-cadeado">
+                <p>Alteração de senha</p>
+            </div>
+        </header>
+        <main>
+            <div class="main-titulo">
+                <img src="./imagens/user.svg" alt="">
+                <h1>Alterar senha do usuário</h1>
+                <p>Preencha os dados abaixo para definir uma nova senha de acesso.</p>
+            </div>
+
+            <hr>
+
+            <form>
+                <div id="form-inputs">
+                    <label for="usuario" class="label">Usuário</label>
+                    <div class="input">
+                        <img src="./imagens/email.svg" alt="">
+                        <input type="text" id="usuario" placeholder="Digite o usuário">
+                    </div>
+
+                    <label for="senha" class="label">Nova senha</label>
+                    <div class="input">
+                        <img src="./imagens/password.svg" alt="">
+                        <input type="password" id="senha" placeholder="Digite a nova senha">
+                    </div>
+
+                    <label for="confirma-senha" class="label">Confirmar nova senha</label>
+                    <div class="input">
+                        <img src="./imagens/password.svg" alt="">
+                        <input type="password" id="confirma-senha" placeholder="Confirme a nova senha">
+                    </div>
+                </div>
+                
+                <hr>
+
+                <button>
+                    <img src="./imagens/cadeado_branco.svg" alt="">
+                    <p>Alterar senha</p>
+                </button>
+            </form>
+        </main>
+        <footer>
+            <img src="" alt="">
+            <p>A nova senha será válida imadiatamente.<br>O usuário poderá utilizá-la no próximo acesso.</p>
+        </footer>
     </div>
 </body>
 </html>
